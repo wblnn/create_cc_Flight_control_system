@@ -7,7 +7,7 @@ local CONFIG = {
     -- 基础悬停油门 (0-100)，需要根据你的飞机重量调整
     base_throttle = 45, 
     
-    -- 电机名称映射 (必须与游戏中外设名称一致，可通过 `peripheral.getNames()` 查看)
+    -- 电机名称映射 (必须与游戏中外设名称一致，可通过 `peripheral.getNames()` 查看)(T_T)
     -- 假设你的电机在 Avionics 中被识别为 "motor" 类型，或者通过名字区分
     motors = {
         FL = "motor_fl", -- 前左 (顺时针)
